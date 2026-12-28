@@ -1,0 +1,43 @@
+{
+  "schema_version": 3,
+  "status": "prepared",
+  "category": "cs.IR",
+  "primary_only": false,
+  "generated_at": "2026-12-28T08:47:13.685117+00:00",
+  "window": {
+    "start": "2026-12-25T08:47:13.685117+00:00",
+    "end": "2026-12-28T08:47:13.685117+00:00"
+  },
+  "sources": [
+    "https://rss.arxiv.org/rss/cs.IR"
+  ],
+  "source_paths": [
+    "runtime/batches/2026-12-28/batch.json",
+    "runtime/batches/2026-12-28/rss.xml"
+  ],
+  "coverage": {
+    "basis": "announcement_batch",
+    "status": "limited",
+    "missing_announcement_dates": [
+      "2026-12-25",
+      "2026-12-28"
+    ],
+    "note": "Missing official announcement snapshots: 2026-12-25; Official RSS snapshot had no items (feed not yet populated): 2026-12-28",
+    "empty_announcement_dates": [
+      "2026-12-28"
+    ]
+  },
+  "open_coverage_gaps": [],
+  "state_sha256": "49bc13fc0db8f28584a3b0ad544dab76e7c4b26de3fd4810091ee492581c9626",
+  "skill": {
+    "version": "3.6.2",
+    "fingerprint": "c0cd98c296b25d5ed3bc9744f43fd8d2c57649638968cfe4fab87f5581d91e65"
+  },
+  "counts": {
+    "captured_candidates": 0,
+    "new_candidates": 0
+  },
+  "intake": {},
+  "candidates": [],
+  "deferred_pending": []
+}
