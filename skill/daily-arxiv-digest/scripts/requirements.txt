@@ -1,0 +1,5 @@
+requests==2.32.4
+beautifulsoup4==4.13.4
+markdownify==1.2.0
+PyMuPDF==1.26.6
+Pillow>=10

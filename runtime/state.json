@@ -1,0 +1,12 @@
+{
+  "schema_version": 3,
+  "screened_versions": {},
+  "digested_versions": {},
+  "pending_versions": {},
+  "coverage_gaps": [],
+  "completed_runs": {},
+  "migration": {
+    "mode": "new_history",
+    "coverage_history": "unknown"
+  }
+}

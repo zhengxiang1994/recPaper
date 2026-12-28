@@ -1,0 +1,14 @@
+interface:
+  display_name: "每日大厂搜广推论文解读"
+  short_description: "每日筛选大厂生产 A/B 搜广推论文，有合格新内容才出刊"
+  default_prompt: "使用 $daily-arxiv-digest 检查今天的 cs.IR，只解读大型平台作者且已核实生产线上 A/B 的搜广推论文，无合格新内容时只保存筛选记录。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true
+

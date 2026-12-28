@@ -1,0 +1,27 @@
+{
+  "version": "3.6.2",
+  "state_schema_version": 3,
+  "fingerprint": "c0cd98c296b25d5ed3bc9744f43fd8d2c57649638968cfe4fab87f5581d91e65",
+  "files": {
+    "references/connector-publish.js": "9d78f688cac11911b544d160528ffe43672555fb6fbceff633c4e6ce01f2d45e",
+    "references/paper-review-guide.md": "bc15a98b4faa4f21d9d064bdef072a268c34fed13efc17425bc6f6c052331632",
+    "references/publishing.md": "259d40711ce2a5523fc8825c939298b6260cbdb25f6062aa424e390ec12b8a51",
+    "references/running.md": "7f62fe6e90a914d5f2d42bd47a5896054537cdb7683cfc3fc8026da53f24e395",
+    "references/selection-policy.md": "308c462b8c0947d44807cae8aef005d57aaa487d14c523d9cfb4daec8438d99f",
+    "scripts/arxiv_digest.py": "e34763383f7b76dee4e3157949e61944f69d487f630f5215eb4fa9f89b2383e1",
+    "scripts/common.py": "5600a0e7e7b6f835632a4d8fd458cbd6b56b6a8dd93738ee40fe37e545b197e7",
+    "scripts/edition.py": "6e9264db35876c75c085723de1ec350fafcb562c89ea06e2169bde00b4ee3248",
+    "scripts/export_public.py": "a97b93a02a7b9a148b8d6cfa459a83c66579a00df91b0dd1c5af2afca751276d",
+    "scripts/package-lock.json": "9196ab77869a728211482c61810b406126ee399d9a3b81cd40aefd1f1f7876a9",
+    "scripts/package.json": "e92891514a8f11ddd997ce54b3093cdaad2c74f15c16dd3c463961007b67da5c",
+    "scripts/publication.py": "2f6663b65e0af3820a9fbfe56b3052169bf226a43bd3d46e2e6d501db3ed5911",
+    "scripts/requirements.txt": "99d77a86e33db6f6609f4b684bda1129a80574a83a8346dd5593900d070ff547",
+    "scripts/retention.py": "2e2463e91d0e5eac8601835c4ef045997dd02678316486aea14be58560408cda",
+    "scripts/review.py": "9ba340a00faa47322dcb3db76129438921d010c3ecc0e2d483928d17fa204027",
+    "scripts/run_state.py": "cc0b146f5bd57b0f391d6157944a25accee00d07232ed8d8262d5fe0a271425c",
+    "scripts/sources.py": "37d1466b1b64a5e2cbac1c69badf84fe5f930b72aa612de0a602490a5d1db0ce",
+    "scripts/state_store.py": "d6274f02ef6482f224c09c5f092532d451708798e3c0f9ad6387323df1e95825",
+    "scripts/validate_math.cjs": "fec72523f9a374ae7fe062afa7a70da8a33eeb794eebefe42b5cb8cdd44f3c2d",
+    "SKILL.md": "f3b2e8e89a866a7c11ff6a041f03db681e8a54d28ceb1adbe2c9bca4d82dfae9"
+  }
+}
