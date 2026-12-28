@@ -1,0 +1,11 @@
+{
+  "announcement_at": "2026-12-28T05:00:00+00:00",
+  "skipped_days": [
+    "saturday",
+    "sunday"
+  ],
+  "papers": [],
+  "source": "https://rss.arxiv.org/rss/cs.IR",
+  "rss_sha256": "7fb2dc883dd6b8acfeba4bbc7e0da8c22dfc671584415c2deeb5078cf392123f",
+  "captured_at": "2026-12-28T08:40:51.342932+00:00"
+}
