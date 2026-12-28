@@ -1,0 +1,41 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228",
+  "skill": {
+    "version": "3.6.2",
+    "fingerprint": "c0cd98c296b25d5ed3bc9744f43fd8d2c57649638968cfe4fab87f5581d91e65"
+  },
+  "digest_path": null,
+  "files": [
+    {
+      "path": "runtime/batches/2026-12-28/batch.json",
+      "size": 307,
+      "sha": "f9dd73fabcb8694f0603d32ead0e3ec58cd938e8"
+    },
+    {
+      "path": "runtime/batches/2026-12-28/rss.xml",
+      "size": 892,
+      "sha": "a825342882d951ff855f96b57c8635a4c57bbb27"
+    },
+    {
+      "path": "runtime/runs/20261228/SCREENING.md",
+      "size": 349,
+      "sha": "7ae62aecaae6d42cfa6ff8fbaaf3481abbaa109e"
+    },
+    {
+      "path": "runtime/runs/20261228/prepared.json",
+      "size": 1174,
+      "sha": "12a57660697142ea0d385e47d2152d23397390db"
+    },
+    {
+      "path": "runtime/runs/20261228/selected.json",
+      "size": 59,
+      "sha": "d8eb7067e10657b305536867e1afe9312a65c54e"
+    },
+    {
+      "path": "runtime/runs/20261228/state-before.json",
+      "size": 236,
+      "sha": "d09bc6f3cb4d3d67e546042074d1d1befb2e0fe4"
+    }
+  ]
+}

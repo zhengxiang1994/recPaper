@@ -1,0 +1,49 @@
+{
+  "run_id": "20261228",
+  "status": "partial",
+  "delivery_status": "not_needed",
+  "screening_status": "complete",
+  "coverage_status": "limited",
+  "coverage": {
+    "basis": "announcement_batch",
+    "status": "limited",
+    "missing_announcement_dates": [
+      "2026-12-25",
+      "2026-12-28"
+    ],
+    "note": "Missing official announcement snapshots: 2026-12-25; Official RSS snapshot had no items (feed not yet populated): 2026-12-28",
+    "empty_announcement_dates": [
+      "2026-12-28"
+    ]
+  },
+  "historical_coverage_status": "limited",
+  "open_coverage_gaps": [
+    {
+      "start": "2026-12-25T08:47:13.685117+00:00",
+      "end": "2026-12-28T08:47:13.685117+00:00",
+      "reason": "Missing official announcement snapshots: 2026-12-25; Official RSS snapshot had no items (feed not yet populated): 2026-12-28",
+      "run_id": "20261228",
+      "id": "f52514e4ee1e2540"
+    }
+  ],
+  "finished_at": "2026-12-28T08:57:10.586413+00:00",
+  "category": "cs.IR",
+  "skill": {
+    "version": "3.6.2",
+    "fingerprint": "c0cd98c296b25d5ed3bc9744f43fd8d2c57649638968cfe4fab87f5581d91e65"
+  },
+  "counts": {
+    "selected": 0,
+    "excluded": 0,
+    "pending": 0
+  },
+  "pending_retries": {
+    "automatic": 0,
+    "manual": 0
+  },
+  "pending_total": 0,
+  "manual_pending": 0,
+  "selected_versions": [],
+  "digest_path": null,
+  "publication_manifest_sha256": "0b024434702302360ab9702d1d6de07666a022091761e930855d57b12a474e7a"
+}
